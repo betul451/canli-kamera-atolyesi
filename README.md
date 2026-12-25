@@ -1,8 +1,8 @@
-# 🎥 Canlı Kamera Atölyesi
+#  Canlı Kamera Atölyesi
 
 Python ve OpenCV kullanılarak geliştirilen bu projede canlı kamera görüntüsü ve video üzerinde çeşitli görüntü işleme teknikleri uygulanmıştır. Proje kapsamında filtreleme, hareket algılama, görünmezlik pelerini ve özel görüntü efektleri gerçekleştirilmiştir.
 
-## 🚀 Özellikler
+##  Özellikler
 
 - Kamera üzerinden canlı görüntü alma
 - Görüntüye farklı filtreler uygulama
@@ -11,7 +11,7 @@ Python ve OpenCV kullanılarak geliştirilen bu projede canlı kamera görüntü
 - Özel görüntü efektleri kullanma
 - FPS (saniyedeki kare sayısı) gösterimi
 
-## 🛠️ Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 - Python
 - OpenCV
